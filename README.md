@@ -7,6 +7,7 @@ A tool-agnostic setup for coding agents — one source of truth for working agre
 ```text
 ai-setup/
 ├── AGENTS.md                        # Core working agreements (always-on)
+├── PROMPTS.md                       # Shareable high-leverage prompt library
 ├── skills/                          # On-demand topic guidance (Agent Skills standard)
 │   ├── delegation/SKILL.md          # Multi-agent delegation & workspace isolation
 │   └── ui-quality/SKILL.md          # UI craft, layout states & real-input verification
@@ -22,6 +23,8 @@ ai-setup/
     ├── test_pretool_safety.py
     └── test_install.py
 ```
+
+See [`PROMPTS.md`](PROMPTS.md) for a standalone, copy-paste library of high-leverage prompts to use selectively alongside `AGENTS.md`.
 
 ## How It Maps Across Tools
 
