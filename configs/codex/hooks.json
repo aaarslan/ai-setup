@@ -1,0 +1,17 @@
+{
+  "description": "PreToolUse safety gate for destructive git, CI, filesystem, and deploy actions.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|apply_patch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CODEX_HOME:-$HOME/.codex}/hooks/pretool-safety.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

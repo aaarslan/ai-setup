@@ -1,0 +1,16 @@
+{
+  "git-and-ci-safety": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command|write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.gemini/config/hooks/pretool-safety.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
